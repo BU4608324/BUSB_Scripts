@@ -191,7 +191,7 @@ const skillValue = document.getElementById("SkillT").value;
 const allOptions = [  
   { value: "", text: "Lista de Transferência:" },
   { value: "SacContestacao", text: "SAC Contestação"},
-  { value: "CRD", text: "CRD"},
+//  { value: "CRD", text: "CRD"},
   { value: "UraPuc", text: "URA PUC" },
   { value: "UraCartoes", text: "URA Cartões" },
   { value: "UraConsorcio", text: "URA Consórcio" },
@@ -208,7 +208,7 @@ const allOptions = [
 const allOptions2 = [
   { value: "", text: "Lista de Transferência:" },
   { value: "SacContestacao", text: "SAC Contestação"},
-  { value: "CRD", text: "CRD"},
+//  { value: "CRD", text: "CRD"},
   { value: "UraPuc", text: "URA PUC" },
   { value: "UraCartoes", text: "URA Cartões" },
   { value: "UraConsorcio", text: "URA Consórcio" },
