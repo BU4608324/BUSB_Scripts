@@ -249,7 +249,7 @@ const skillConfig2 = {
       { value: "36326490", text: "CRC-3351-PA69" },
       { value: "36326491", text: "CRC-3351-PA99" },
       { value: "36326492", text: "CRC-3351-PA10" },
-      { value: "36326493", text: "RC-3351-PA09" },
+      { value: "36326493", text: "CRC-3351-PA09" },
       { value: "PUC", text: "URA PUC" }
     ],
 
