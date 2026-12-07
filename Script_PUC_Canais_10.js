@@ -53,7 +53,22 @@ const skillConfig = {
     "25166399": [
       {value: "PUC", text: "URA PUC"}
     ],
-    "3351": [
+        "20868530": [
+      {value: "20868534", text: "Consórcio Transferência"},
+      {value: "20868532", text: "Consórcio Funchal"},
+      {value: "PUC", text: "URA PUC"}
+    ]
+  }
+};
+
+// Configuração de skills 2
+const skillConfig2 = {
+  skills2: {
+    "25166174": "25166174 - TER Coopera",
+  },
+  
+  transferOptions: {
+    default: [
       {value: "36327012", text: "CRC-3155-PA_09"},
       {value: "36327013", text: "CRC-3155-PA_19"},
       {value: "36327014", text: "CRC-3155-PA_69"},
@@ -68,6 +83,7 @@ const skillConfig = {
     ]
   }
 };
+
 
 // Gerenciar transferências
 function setupTransfers() {
