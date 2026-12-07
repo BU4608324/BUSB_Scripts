@@ -1,6 +1,11 @@
-// Funções de cópia
+
+// ======================================================
+// FUNÇÕES DE CÓPIA
+// ======================================================
+
 function copyToClipboard(elementId) {
   const copyText = document.getElementById(elementId);
+
   if (copyText) {
     copyText.select();
     document.execCommand("copy");
@@ -12,7 +17,11 @@ function copyOnFocus(elementId) {
   copyToClipboard(elementId);
 }
 
-// Função auxiliar para criar opções
+
+// ======================================================
+// FUNÇÃO AUXILIAR PARA CRIAR OPÇÕES
+// ======================================================
+
 function createOption(value, text) {
   const option = document.createElement('option');
   option.value = value;
@@ -20,13 +29,19 @@ function createOption(value, text) {
   return option;
 }
 
-// Preencher dropdown de navegação
+
+// ======================================================
+// PREENCHER DROPDOWN DE NAVEGAÇÃO
+// ======================================================
+
 function populateNavigation() {
   const caminho = document.getElementById('Caminho').value.split(',');
   const select = document.getElementById('navegacaoURA');
-  
+
   select.innerHTML = '';
-  select.appendChild(createOption('', 'Navegação:')).disabled = true;
+  select.appendChild(
+    createOption('', 'Navegação:')
+  ).disabled = true;
 
   caminho.forEach(item => {
     const option = createOption(item.trim(), item.trim());
@@ -35,127 +50,282 @@ function populateNavigation() {
   });
 }
 
-// Configuração de skills
+
+// ======================================================
+// CONFIGURAÇÃO DE SKILLS - N2
+// ======================================================
+
 const skillConfig = {
   skills: {
     "25166174": "25166174 - TER Coopera",
   },
-  
+
   transferOptions: {
     default: [
-        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-//        {value: "29221348", text: "CRD"},
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        { value: "CARTOES", text: "URA CARTOES" },
-        { value: "CONSORCIOS", text: "URA CONSORCIOS" }  
+      { value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA" },
+      { value: "PUC", text: "URA PUC" },
+      { value: "SIPAG", text: "URA SIPAG" },
+      { value: "CARTOES", text: "URA CARTOES" },
+      { value: "CONSORCIOS", text: "URA CONSORCIOS" }
     ],
+
     "25166399": [
-      {value: "PUC", text: "URA PUC"}
+      { value: "PUC", text: "URA PUC" }
     ],
-        "20868530": [
-      {value: "20868534", text: "Consórcio Transferência"},
-      {value: "20868532", text: "Consórcio Funchal"},
-      {value: "PUC", text: "URA PUC"}
+
+    "20868530": [
+      { value: "20868534", text: "Consórcio Transferência" },
+      { value: "20868532", text: "Consórcio Funchal" },
+      { value: "PUC", text: "URA PUC" }
     ]
   }
 };
 
-// Configuração de skills 2
+
+// ======================================================
+// CONFIGURAÇÃO DE SKILLS 2 - N3
+// ======================================================
+
 const skillConfig2 = {
   skills2: {
     "25166174": "25166174 - TER Coopera",
   },
-  
+
   transferOptions: {
     default: [
-      {value: "36327012", text: "CRC-3155-PA_09"},
-      {value: "36327013", text: "CRC-3155-PA_19"},
-      {value: "36327014", text: "CRC-3155-PA_69"},
-      {value: "36327015", text: "CRC-3155-PA_97"},
-      {value: "36327016", text: "CRC-3155-PA_20"},
-      {value: "PUC", text: "URA PUC"}
+      { value: "36327012", text: "CRC-3155-PA_09" },
+      { value: "36327013", text: "CRC-3155-PA_19" },
+      { value: "36327014", text: "CRC-3155-PA_69" },
+      { value: "36327015", text: "CRC-3155-PA_97" },
+      { value: "36327016", text: "CRC-3155-PA_20" },
+      { value: "PUC", text: "URA PUC" }
     ],
-        "20868530": [
-      {value: "20868534", text: "Consórcio Transferência"},
-      {value: "20868532", text: "Consórcio Funchal"},
-      {value: "PUC", text: "URA PUC"}
+
+    "20868530": [
+      { value: "20868534", text: "Consórcio Transferência" },
+      { value: "20868532", text: "Consórcio Funchal" },
+      { value: "PUC", text: "URA PUC" }
     ]
   }
 };
 
 
-// Gerenciar transferências
+// ======================================================
+// GERENCIAR TRANSFERÊNCIAS N2
+// ======================================================
+
 function setupTransfers() {
   const skillValue = document.getElementById("SkillT").value;
   const select = document.getElementById("ListaTransf");
-  const options = skillConfig.transferOptions[skillValue] || skillConfig.transferOptions.default;
+
+  const options =
+    skillConfig.transferOptions[skillValue] ||
+    skillConfig.transferOptions.default;
 
   select.innerHTML = '';
-  select.appendChild(createOption('', 'Lista de Transferência:')).disabled = true;
+
+  select.appendChild(
+    createOption('', 'Lista de Transferência:')
+  ).disabled = true;
 
   options.forEach(opt => {
     if (opt.value !== skillValue) {
-      select.appendChild(createOption(opt.value, opt.text));
+      select.appendChild(
+        createOption(opt.value, opt.text)
+      );
     }
   });
 }
 
-// Exibir skill de origem
-function showOriginSkill() {
-  const skillOrigem = document.getElementById('SkillOrigem').value;
-  const origemElement = document.getElementById('Origem');
-  
-  if (origemElement) {
-    const skillText = skillConfig.skills[skillOrigem] || '';
-    origemElement.value = skillText ? `${skillOrigem} - ${skillText}` : '';
-  }
-}
 
-// Controle de transferência
-function handleTransfer() {
-  const select = document.getElementById('ListaTransf');
-  const button = document.getElementById('openConfirmation');
-  
-  button.disabled = !select.value;
-  button.style.cursor = select.value ? "pointer" : "not-allowed";
+// ======================================================
+// GERENCIAR TRANSFERÊNCIAS N3
+// ======================================================
 
-  select.addEventListener('change', () => {
-    button.disabled = !select.value;
-    button.style.cursor = select.value ? "pointer" : "not-allowed";
+function setupTransfersN3() {
+  const skillValue = document.getElementById("SkillT").value;
+  const select = document.getElementById("ListaTransfN3");
+
+  const options =
+    skillConfig2.transferOptions[skillValue] ||
+    skillConfig2.transferOptions.default;
+
+  select.innerHTML = '';
+
+  select.appendChild(
+    createOption('', 'Lista de Transferência N3:')
+  ).disabled = true;
+
+  options.forEach(opt => {
+    if (opt.value !== skillValue) {
+      select.appendChild(
+        createOption(opt.value, opt.text)
+      );
+    }
   });
 }
 
-// Confirmar transferência
-function confirmTransfer() {
-  const opTransf = document.getElementById('ListaTransf').value;
-  if (!opTransf) return alert("Nenhuma opção selecionada.");
 
-  const skillName = skillConfig.skills[opTransf] || 
-                   (opTransf === 'PUC' ? 'URA PUC' : 'URA COOPERA');
-  
-  if (confirm(`Realmente deseja transferir?`)) {
-    document.getElementById('openConfirmation').value = "transf";
-    console.log('Transferência confirmada para:', skillName);
+// ======================================================
+// EXIBIR SKILL DE ORIGEM
+// ======================================================
+
+function showOriginSkill() {
+  const skillOrigem = document.getElementById('SkillOrigem').value;
+  const origemElement = document.getElementById('Origem');
+
+  if (origemElement) {
+    const skillText = skillConfig.skills[skillOrigem] || '';
+
+    origemElement.value = skillText
+      ? `${skillOrigem} - ${skillText}`
+      : '';
   }
 }
+
+
+// ======================================================
+// CONTROLE DE TRANSFERÊNCIA N2
+// ======================================================
+
+function handleTransfer() {
+  const select = document.getElementById('ListaTransf');
+  const button = document.getElementById('openConfirmation');
+
+  button.disabled = !select.value;
+  button.style.cursor = select.value
+    ? "pointer"
+    : "not-allowed";
+
+  select.addEventListener('change', () => {
+    button.disabled = !select.value;
+    button.style.cursor = select.value
+      ? "pointer"
+      : "not-allowed";
+  });
+}
+
+
+// ======================================================
+// CONTROLE DE TRANSFERÊNCIA N3
+// ======================================================
+
+function handleTransferN3() {
+  const select = document.getElementById('ListaTransfN3');
+  const button = document.getElementById('openConfirmationN3');
+
+  button.disabled = !select.value;
+  button.style.cursor = select.value
+    ? "pointer"
+    : "not-allowed";
+
+  select.addEventListener('change', () => {
+    button.disabled = !select.value;
+    button.style.cursor = select.value
+      ? "pointer"
+      : "not-allowed";
+  });
+}
+
+
+// ======================================================
+// CONFIRMAR TRANSFERÊNCIA N2
+// ======================================================
+
+function confirmTransfer() {
+  const opTransf = document.getElementById('ListaTransf').value;
+
+  if (!opTransf) {
+    return alert("Nenhuma opção selecionada.");
+  }
+
+  const skillName =
+    skillConfig.skills[opTransf] ||
+    (opTransf === 'PUC' ? 'URA PUC' : 'URA COOPERA');
+
+  if (confirm("Realmente deseja transferir?")) {
+    document.getElementById('openConfirmation').value = "transf";
+
+    console.log(
+      'Transferência N2 confirmada para:',
+      skillName
+    );
+  }
+}
+
+
+// ======================================================
+// CONFIRMAR TRANSFERÊNCIA N3
+// ======================================================
+
+function confirmTransferN3() {
+  const opTransf = document.getElementById('ListaTransfN3').value;
+
+  if (!opTransf) {
+    return alert("Nenhuma opção selecionada na N3.");
+  }
+
+  if (confirm("Realmente deseja transferir para N3?")) {
+    document.getElementById('openConfirmationN3').value = "transf";
+
+    console.log(
+      'Transferência N3 confirmada para:',
+      opTransf
+    );
+  }
+}
+
+
+// ======================================================
+// CONFIRMAR GRAVAÇÃO DE TELA
+// ======================================================
 
 function confirmRecording() {
   document.getElementById("recordingModal").style.display = "none";
   document.getElementById("overlay").style.display = "none";
 }
 
-// Inicialização
+
+// ======================================================
+// INICIALIZAÇÃO
+// ======================================================
+
 window.onload = function() {
+
+  // Navegação da URA
   populateNavigation();
+
+  // Transferência N2
   setupTransfers();
-  showOriginSkill();
   handleTransfer();
+
+  // Transferência N3
+  setupTransfersN3();
+  handleTransferN3();
+
+  // Skill de origem
+  showOriginSkill();
+
+  // Modal de gravação
   document.getElementById("recordingModal").style.display = "block";
   document.getElementById("overlay").style.display = "block";
-  document.getElementById('openConfirmation').addEventListener('click', confirmTransfer);
-  document.getElementById("btnPesquisa").addEventListener("click", function() {
-    this.value = "pesquisa";
-    console.log('Botão pesquisa acionado');
-  });
+
+  // Evento do botão N2
+  document.getElementById('openConfirmation')
+    .addEventListener('click', confirmTransfer);
+
+  // Evento do botão N3
+  document.getElementById('openConfirmationN3')
+    .addEventListener('click', confirmTransferN3);
+
+  // Botão de pesquisa
+  document.getElementById("btnPesquisa")
+    .addEventListener("click", function() {
+
+      this.value = "pesquisa";
+
+      console.log('Botão pesquisa acionado');
+
+    });
+
 };
