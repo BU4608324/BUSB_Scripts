@@ -69,10 +69,6 @@ const skillConfig = {
       { value: "CONSORCIOS", text: "URA CONSORCIOS" }
     ],
 
-    "25166399": [
-      { value: "PUC", text: "URA PUC" }
-    ],
-
     "20868530": [
       { value: "20868534", text: "Consórcio Transferência" },
       { value: "20868532", text: "Consórcio Funchal" },
@@ -101,6 +97,20 @@ const skillConfig2 = {
       { value: "PUC", text: "URA PUC" }
     ],
 
+    "20907998": [
+      { value: "36326760", text: "CRC-3351-PA99" },
+      { value: "36326485", text: "CRC-3351-PA97" },
+      { value: "36326486", text: "CRC-3351-PA29" },
+      { value: "36326487", text: "CRC-3351-PA59" },
+      { value: "36326488", text: "CRC-3351-PA11" },
+      { value: "36326489", text: "CRC-3351-PA89" },
+      { value: "36326490", text: "CRC-3351-PA69" },
+      { value: "36326491", text: "CRC-3351-PA99" },
+      { value: "36326492", text: "CRC-3351-PA10" },
+      { value: "36326493", text: "RC-3351-PA09" },
+      { value: "PUC", text: "URA PUC" }
+    ],
+    
     "20868530": [
       { value: "20868534", text: "Consórcio Transferência" },
       { value: "20868532", text: "Consórcio Funchal" },
