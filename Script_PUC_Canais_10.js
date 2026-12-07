@@ -69,9 +69,9 @@ const skillConfig = {
 //============================================================================
     "20907998": [
        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-       {value: "29220975", text: "Credito Funchal"},
-       {value: "29221351", text: "Previ Retencao"},
-       {value: "29221352", text: "Seguro Vida Retencao"},
+       {value: "29220975", text: "29220975 - Credito Funchal"},
+       {value: "29221351", text: "29221351 - Previ Retencao"},
+       {value: "29221352", text: "29221352 - Seguro Vida Retencao"},
        {value: "PUC", text: "URA PUC"},
        {value: "SIPAG", text: "URA SIPAG"},
        {value: "CARTOES", text: "URA CARTOES"},
