@@ -152,17 +152,19 @@ function setupTransfers() {
   });
 }
 
-
 // ======================================================
 // GERENCIAR TRANSFERÊNCIAS N3
+// Consulta a variável global ResponseCooperativa
 // ======================================================
 
 function setupTransfersN3() {
-  const skillValue = document.getElementById("SkillT").value;
+
+  const cooperativaValue = document.getElementById("Cooperativa").value.trim();
+
   const select = document.getElementById("ListaTransfN3");
 
   const options =
-    skillConfig2.transferOptions[skillValue] ||
+    skillConfig2.transferOptions[cooperativaValue] ||
     skillConfig2.transferOptions.default;
 
   select.innerHTML = '';
@@ -172,14 +174,17 @@ function setupTransfersN3() {
   ).disabled = true;
 
   options.forEach(opt => {
-    if (opt.value !== skillValue) {
+
+    if (opt.value !== cooperativaValue) {
       select.appendChild(
         createOption(opt.value, opt.text)
       );
     }
-  });
-}
 
+  });
+
+  console.log("Cooperativa identificada para N3:", cooperativaValue);
+}
 
 // ======================================================
 // EXIBIR SKILL DE ORIGEM
