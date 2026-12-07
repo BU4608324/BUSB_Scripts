@@ -60,6 +60,11 @@ const skillConfig = {
       {value: "36327015", text: "CRC-3155-PA_97"},
       {value: "36327016", text: "CRC-3155-PA_20"},
       {value: "PUC", text: "URA PUC"}
+    ],
+        "20868530": [
+      {value: "20868534", text: "Consórcio Transferência"},
+      {value: "20868532", text: "Consórcio Funchal"},
+      {value: "PUC", text: "URA PUC"}
     ]
   }
 };
