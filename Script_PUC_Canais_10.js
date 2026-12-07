@@ -69,6 +69,11 @@ const skillConfig = {
       { value: "CONSORCIOS", text: "URA CONSORCIOS" }
     ],
 
+    "20907998": [
+        {value: "29220975", text: "Credito Funchal"},
+        {value: "PUC", text: "URA PUC"}
+    ],
+    
     "20868530": [
       { value: "20868534", text: "Consórcio Transferência" },
       { value: "20868532", text: "Consórcio Funchal" },
@@ -96,7 +101,7 @@ const skillConfig2 = {
       { value: "36327016", text: "CRC-3155-PA_20" },
       { value: "PUC", text: "URA PUC" }
     ],
-
+    
     "20907998": [
       { value: "36326760", text: "CRC-3351-PA99" },
       { value: "36326485", text: "CRC-3351-PA97" },
