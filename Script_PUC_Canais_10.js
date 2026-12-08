@@ -252,8 +252,7 @@ const skillConfig2 = {
       {value: "36326490", text: "CRC-3351-PA_6"},
       {value: "36326491", text: "CRC-3351-PA_9"},
       {value: "36326492", text: "CRC-3351-PA_10"},
-      {value: "36326493", text: "CRC-3351-PA_0"},
-      {value: "PUC", text: "URA PUC"}
+      {value: "36326493", text: "CRC-3351-PA_0"}
     ],
 
     "3155": [
@@ -261,8 +260,7 @@ const skillConfig2 = {
       {value: "36327013", text: "CRC-3155-PA_19"},
       {value: "36327014", text: "CRC-3155-PA_6"},
       {value: "36327015", text: "CRC-3155-PA_97"},
-      {value: "36327016", text: "CRC-3155-PA_20"},
-      {value: "PUC", text: "URA PUC"}
+      {value: "36327016", text: "CRC-3155-PA_20"}
     ],
     
     "1234": [
