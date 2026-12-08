@@ -243,23 +243,23 @@ const skillConfig2 = {
     ],
     
     "3351": [
-      {value: "36326760", text: "CRC-3351-PA99"},
-      {value: "36326485", text: "CRC-3351-PA97"},
-      {value: "36326486", text: "CRC-3351-PA29"},
-      {value: "36326487", text: "CRC-3351-PA59"},
-      {value: "36326488", text: "CRC-3351-PA11"},
-      {value: "36326489", text: "CRC-3351-PA89"},
-      {value: "36326490", text: "CRC-3351-PA69"},
-      {value: "36326491", text: "CRC-3351-PA99"},
-      {value: "36326492", text: "CRC-3351-PA10"},
-      {value: "36326493", text: "CRC-3351-PA09"},
+      {value: "36326760", text: "CRC-3351-PA_99"},
+      {value: "36326485", text: "CRC-3351-PA_97"},
+      {value: "36326486", text: "CRC-3351-PA_2"},
+      {value: "36326487", text: "CRC-3351-PA_5"},
+      {value: "36326488", text: "CRC-3351-PA_11"},
+      {value: "36326489", text: "CRC-3351-PA_8"},
+      {value: "36326490", text: "CRC-3351-PA_6"},
+      {value: "36326491", text: "CRC-3351-PA_9"},
+      {value: "36326492", text: "CRC-3351-PA_10"},
+      {value: "36326493", text: "CRC-3351-PA_0"},
       {value: "PUC", text: "URA PUC"}
     ],
 
     "3155": [
-      {value: "36327012", text: "CRC-3155-PA_09"},
+      {value: "36327012", text: "CRC-3155-PA_0"},
       {value: "36327013", text: "CRC-3155-PA_19"},
-      {value: "36327014", text: "CRC-3155-PA_69"},
+      {value: "36327014", text: "CRC-3155-PA_6"},
       {value: "36327015", text: "CRC-3155-PA_97"},
       {value: "36327016", text: "CRC-3155-PA_20"},
       {value: "PUC", text: "URA PUC"}
