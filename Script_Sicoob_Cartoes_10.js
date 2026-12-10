@@ -110,20 +110,31 @@ const skillConfig = {
       {value: "CARTOES", text: "URA CARTOES"},
       {value: "PUC", text: "URA PUC"} 
     ],
+    "29269552": [
+      {value: "CARTOES", text: "URA CARTOES"},
+      {value: "PUC", text: "URA PUC"} 
+    ],
 //====Cartoes_2========================================================================
-    "25166176": [
+    "29269556": [
 //    {value: "CARTOES", text: "URA CARTOES"},
       {value: "CARTOES", text: "URA CARTOES"}
     ],
-
+    "29269557": [
+//    {value: "CARTOES", text: "URA CARTOES"},
+      {value: "CARTOES", text: "URA CARTOES"}
+    ],
+    "29269558": [
+//    {value: "CARTOES", text: "URA CARTOES"},
+      {value: "CARTOES", text: "URA CARTOES"}
+    ],
 //====Cartoes_3========================================================================
-    "29221348": [
+    "29269560": [
       {value: "29269551", text: "Card_Cresol_Retencao"},
       {value: "CRESOL", text: "URA CRESOL"}
     ],
 
 //====Cartoes_4========================================================================
-    "29221350": [
+    "29269559": [
       {value: "29269582", text: "Card_Sicoob_BNDES"},
       {value: "29269553", text: "Card_Sicoob_Retencao"},
 //    {value: "29221348", text: "CRD"},
@@ -132,25 +143,25 @@ const skillConfig = {
     ],
 
 //====Cartoes_5========================================================================
-    "29221354": [
+    "29269551": [
       {value: "CRESOL", text: "URA CRESOL"},
       {value: "PUC", text: "URA PUC"}
     ],
 
 //====Cartoes_6========================================================================
-    "29221356": [
+    "29269569": [
       {value: "29269553", text: "Card_Sicoob_Retencao"},
       {value: "CARTOES", text: "URA CARTOES"}
     ],
 
 //====Cartoes_7========================================================================
-    "35629619": [
+    "29269591": [
       {value: "29269553", text: "Card_Sicoob_Retencao"},
 //    {value: "29221348", text: "CRD"},
       {value: "CARTOES", text: "URA CARTOES"}
     ],
 //====Cartoes_8========================================================================
-    "20868530": [
+    "29269589": [
       {value: "29269553", text: "Card_Sicoob_Retencao"},
 //    {value: "29221348", text: "CRD"},
       {value: "PUC", text: "URA PUC"},
