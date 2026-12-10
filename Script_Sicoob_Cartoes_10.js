@@ -57,172 +57,104 @@ function populateNavigation() {
 
 const skillConfig = {
   skills: {
-    "25166174": "25166174 - TER Coopera",
+    "29269551": "Card_Cresol_Retencao",
+    "29269552": "Card_Parceria_Retencao",
+    "29269553": "Card_Sicoob_Retencao",
+    "29269556": "Card_Ailos_Atendente",
+    "29269557": "Card_Ailos_Cartao",
+    "29269558": "Card_Ailos_Erro_Validac_URA",
+    "29269559": "Card_Cartao_Emergencia",
+    "29269560": "Card_Cresol_App",
+    "29269561": "Card_Cresol_Atendente",
+    "29269562": "Card_Cresol_Cadastro",
+    "29269563": "Card_Cresol_Cartao",
+    "29269564": "Card_Cresol_Contestar",
+    "29269565": "Card_Cresol_Emergencia",
+    "29269566": "Card_Cresol_Fatura",
+    "29269567": "Card_Cresol_Internet_Bankin",
+    "29269568": "Card_Cresol_Pagamento_Digital",
+    "29269569": "Card_Parceria_App",
+    "29269570": "Card_Parceria_Atendente",
+    "29269571": "Card_Parceria_Cadastro",
+    "29269572": "Card_Parceria_Cartao",
+    "29269573": "Card_Parceria_Contestar",
+    "29269574": "Card_Parceria_Fatura",
+    "29269575": "Card_Parceria_Limite",
+    "29269576": "Card_Parceria_Pagamento_Digital",
+    "29269577": "Card_Parceria_Pontos",
+    "29269578": "Card_Parceria_VIP",
+    "29269579": "Card_Parceria_VIP_Pagamento_Digital",
+    "29269580": "Card_Sicoob_App",
+    "29269581": "Card_Sicoob_Atendente",
+    "29269582": "Card_Sicoob_BNDES",
+    "29269583": "Card_Sicoob_Cadastro",
+    "29269584": "Card_Sicoob_Cartao",
+    "29269585": "Card_Sicoob_Contestar",
+    "29269586": "Card_Sicoob_Erro_Valida_URA",
+    "29269587": "Card_Sicoob_Fatura",
+    "29269588": "Card_Sicoob_Pagamento_Digital",
+    "29269589": "Card_Sicoob_VIP",
+    "29269590": "Card_Sicoob_VIP_Pagamento_Digital",
+    "29269591": "Card_VIP_Emergencial",
+    "29269592": "Card_VIP_Erro_Validacao_URA",
+    "29269593": "Cresol_Erro_Validacao_URA"
   },
 
   transferOptions: {
     default: [
-      {value: "PUC", text: "URA PUC"},
-      {value: "SIPAG", text: "URA SIPAG"},
-      {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-//============================================================================
-    "20907998": [
-       {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-       {value: "29220975", text: "29220975 - Credito Funchal"},
-       {value: "29221351", text: "29221351 - Previ Retencao"},
-       {value: "29221352", text: "29221352 - Seguro Vida Retencao"},
-       {value: "PUC", text: "URA PUC"},
-       {value: "SIPAG", text: "URA SIPAG"},
-       {value: "CARTOES", text: "URA CARTOES"},
-       {value: "CONSORCIOS", text: "URA CONSORCIOS"}  
-    ],
-//============================================================================
-    "25166176": [
-        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}  
-    ],
-
-    "29221347": [
-        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}  
-    ],
-
-    "25166181": [
-        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}  
-    ],
-
-    "25166182": [
-        {value: "35629618", text: "35629618 - HOME_BROKER_CONTINGENCIA"},
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES" },
-        {value: "CONSORCIOS", text: "URA CONSORCIOS" }  
-    ],
-//============================================================================
-    "25166177": [
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-
-    "25166179": [
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-    "25166180": [
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-    "29221349": [
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-    "25166184": [
-        {value: "PUC", text: "URA PUC"},
-        {value: "SIPAG", text: "URA SIPAG"},
-        {value: "CARTOES", text: "URA CARTOES"},
-        {value: "CONSORCIOS", text: "URA CONSORCIOS"}
-    ],
-//============================================================================
-    "29221348": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "25166185": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221353": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221351": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221355": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221352": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221365": [
-        {value: "PUC", text: "URA PUC"}
-    ],
-
-//============================================================================
-    "29221350": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221360": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221361": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221362": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221363": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221364": [
-        {value: "29220975", text: "Credito Funchal"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-
-//============================================================================
-    "29221354": [
-        {value: "29221351", text: "Previ Retencao"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-
-//============================================================================
-    "29221356": [
-        {value: "29221352", text: "Seguro Vida Retencao"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221357": [
-        {value: "29221352", text: "Seguro Vida Retencao"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221358": [
-        {value: "29221352", text: "Seguro Vida Retencao"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-    "29221359": [
-        {value: "29221352", text: "Seguro Vida Retencao"},
-        {value: "PUC", text: "URA PUC"}
-    ],
-
-//============================================================================
-    "35629619": [
-      {value: "PUC", text: "URA PUC"},
-      {value: "COOPERA", text: "URA COOPERA"}
-    ],
-//============================================================================
-    "20868530": [
-      {value: "20868534", text: "Consórcio Transferência"},
+      {value: "CARTOES", text: "URA CARTOES"},
       {value: "PUC", text: "URA PUC"}
+    ],
+//====Cartoes_1========================================================================
+    "20907998": [
+      {value: "CARTOES", text: "URA CARTOES"},
+      {value: "PUC", text: "URA PUC"} 
+    ],
+//====Cartoes_2========================================================================
+    "25166176": [
+//    {value: "CARTOES", text: "URA CARTOES"},
+      {value: "CARTOES", text: "URA CARTOES"}
+    ],
+
+//====Cartoes_3========================================================================
+    "29221348": [
+      {value: "29269551", text: "Card_Cresol_Retencao"},
+      {value: "CRESOL", text: "URA CRESOL"}
+    ],
+
+//====Cartoes_4========================================================================
+    "29221350": [
+      {value: "29269582", text: "Card_Sicoob_BNDES"},
+      {value: "29269553", text: "Card_Sicoob_Retencao"},
+//    {value: "29221348", text: "CRD"},
+      {value: "CARTOES", text: "URA CARTOES"},
+      {value: "PUC", text: "URA PUC"}
+    ],
+
+//====Cartoes_5========================================================================
+    "29221354": [
+      {value: "CRESOL", text: "URA CRESOL"},
+      {value: "PUC", text: "URA PUC"}
+    ],
+
+//====Cartoes_6========================================================================
+    "29221356": [
+      {value: "29269553", text: "Card_Sicoob_Retencao"},
+      {value: "CARTOES", text: "URA CARTOES"}
+    ],
+
+//====Cartoes_7========================================================================
+    "35629619": [
+      {value: "29269553", text: "Card_Sicoob_Retencao"},
+//    {value: "29221348", text: "CRD"},
+      {value: "CARTOES", text: "URA CARTOES"}
+    ],
+//====Cartoes_8========================================================================
+    "20868530": [
+      {value: "29269553", text: "Card_Sicoob_Retencao"},
+//    {value: "29221348", text: "CRD"},
+      {value: "PUC", text: "URA PUC"},
+      {value: "CARTOES", text: "URA CARTOES"}
     ]
   }
 };
@@ -234,7 +166,47 @@ const skillConfig = {
 
 const skillConfig2 = {
   skills2: {
-    "25166174": "25166174 - TER Coopera",
+    "29269551": "Card_Cresol_Retencao",
+    "29269552": "Card_Parceria_Retencao",
+    "29269553": "Card_Sicoob_Retencao",
+    "29269556": "Card_Ailos_Atendente",
+    "29269557": "Card_Ailos_Cartao",
+    "29269558": "Card_Ailos_Erro_Validac_URA",
+    "29269559": "Card_Cartao_Emergencia",
+    "29269560": "Card_Cresol_App",
+    "29269561": "Card_Cresol_Atendente",
+    "29269562": "Card_Cresol_Cadastro",
+    "29269563": "Card_Cresol_Cartao",
+    "29269564": "Card_Cresol_Contestar",
+    "29269565": "Card_Cresol_Emergencia",
+    "29269566": "Card_Cresol_Fatura",
+    "29269567": "Card_Cresol_Internet_Bankin",
+    "29269568": "Card_Cresol_Pagamento_Digital",
+    "29269569": "Card_Parceria_App",
+    "29269570": "Card_Parceria_Atendente",
+    "29269571": "Card_Parceria_Cadastro",
+    "29269572": "Card_Parceria_Cartao",
+    "29269573": "Card_Parceria_Contestar",
+    "29269574": "Card_Parceria_Fatura",
+    "29269575": "Card_Parceria_Limite",
+    "29269576": "Card_Parceria_Pagamento_Digital",
+    "29269577": "Card_Parceria_Pontos",
+    "29269578": "Card_Parceria_VIP",
+    "29269579": "Card_Parceria_VIP_Pagamento_Digital",
+    "29269580": "Card_Sicoob_App",
+    "29269581": "Card_Sicoob_Atendente",
+    "29269582": "Card_Sicoob_BNDES",
+    "29269583": "Card_Sicoob_Cadastro",
+    "29269584": "Card_Sicoob_Cartao",
+    "29269585": "Card_Sicoob_Contestar",
+    "29269586": "Card_Sicoob_Erro_Valida_URA",
+    "29269587": "Card_Sicoob_Fatura",
+    "29269588": "Card_Sicoob_Pagamento_Digital",
+    "29269589": "Card_Sicoob_VIP",
+    "29269590": "Card_Sicoob_VIP_Pagamento_Digital",
+    "29269591": "Card_VIP_Emergencial",
+    "29269592": "Card_VIP_Erro_Validacao_URA",
+    "29269593": "Cresol_Erro_Validacao_URA"
   },
 
   transferOptions: {
