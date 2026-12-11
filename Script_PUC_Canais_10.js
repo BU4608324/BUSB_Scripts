@@ -261,6 +261,7 @@ const skillConfig2 = {
       {value: "36327014", text: "CRC-3155-PA_6"},
       {value: "36327015", text: "CRC-3155-PA_97"},
       {value: "36327016", text: "CRC-3155-PA_20"},
+      {value: "20907998", text: "CRC-3155-PA_HML"},
       {value: "36327084", text: "CRC-3155-PA_88"}
     ],
     
